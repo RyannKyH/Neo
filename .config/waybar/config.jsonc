@@ -11,7 +11,7 @@
     // Choose the order of the modules
     "modules-left": [
 	  //"custom/poweroff",
-    "group/power",
+    //"group/power",
     //"custom/playpause",
     //"custom/appmenu",
     "niri/workspaces",
